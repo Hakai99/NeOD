@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="NeOD assets/NeOD
-.png" alt="NeOD logo" width="640"/>
+<img src="https://github.com/Hakai99/NeOD/blob/main/NeOD%20assets/NeOD.png" alt="NeOD logo" width="640"/>
 
 # NeOD
 
